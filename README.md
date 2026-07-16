@@ -2,6 +2,8 @@
 
 LCHE Fruity is a portfolio-grade, high-end e-commerce platform built to showcase immersive frontend visuals, interactive user flows, and an end-to-end type-safe API infrastructure. Designed around a warm, luxurious color palette (orange, peach, cream, and deep chocolate), the platform is optimized for seamless local development and production scalability.
 
+https://github.com/user-attachments/assets/42be163f-90f4-416d-8db6-155bdfb32962
+
 ---
 
 ## 🚀 Live Demo & Key Highlights
